@@ -1,18 +1,18 @@
 import streamlit as st
 import pandas as pd
-import joblib
+import joblib  
 teams = [
     'Royal Challengers Bangalore',
  'Kings XI Punjab',
  'Chennai Super Kings',
  'Delhi Capitals',
  'Gujarat Titans',
- 'Kolkata Knight Riders',
+ 'Kolkata Knight Riders', 
  'Lucknow Super Giants',
  'Mumbai Indians',
  'Rajasthan Royals',
  'Sunrisers Hyderabad'
-]
+]   
 cities = ['Bangalore', 'Chandigarh', 'Delhi', 'Mumbai', 'Kolkata', 'Jaipur',
        'Hyderabad', 'Chennai', 'Cape Town', 'Port Elizabeth', 'Durban',
        'Centurion', 'East London', 'Johannesburg', 'Kimberley',
@@ -27,9 +27,9 @@ st.title("IPL Winner Prediction")
 
 col1, col2 = st.columns(2)
 
-with col1:
+with col1:   
     batting_team = st.selectbox("Select Batting Team",sorted(teams))
-with col2:
+with col2:   
     bowling_team = st.selectbox("Select Bowling Team",sorted(teams))
 
     selected_city = st.selectbox('select host city',sorted(cities))
@@ -42,7 +42,7 @@ with col3:
     score = st.number_input('Score',min_value=0)
 with col4:
     overs = st.number_input('Over completed')
-with col5:
+with col5:   
     wickets = st.number_input('Wickets out')
 
 if st.button('Predict Probability'):
